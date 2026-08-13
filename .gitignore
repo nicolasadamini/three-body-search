@@ -1,0 +1,14 @@
+# Raw scan data — hundreds of MB, fully regenerable from src/
+out/
+*.npy
+*.dylib
+*.so
+*.log
+
+# Published papers are copyrighted and are NOT redistributed here.
+# See README for where to obtain them.
+*.pdf
+
+__pycache__/
+*.pyc
+.DS_Store
