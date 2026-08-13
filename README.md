@@ -37,6 +37,10 @@ way to search it. So: *plausibly* new, **not** *certainly* new.
 
 ## The best candidate
 
+![the orbit](results/orbit_best_poster.png)
+
+*The faint closed curve is the whole orbit; the three bodies retrace it forever. Animation: [`results/orbit_best.gif`](results/orbit_best.gif).*
+
 ```
 G = 1,  m₁ = m₂ = m₃ = 1,  centre of mass at the origin
 
